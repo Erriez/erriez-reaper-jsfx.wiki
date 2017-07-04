@@ -28,7 +28,9 @@ Open a file explorer to the REAPER\Data directory:
 * Files and directories Mac OS X:
 `/Users/<username>/Library/Application Support/REAPER/Data/erriez_midi_velocity_viewer_drums/`
 
-Create a new .txt file. This is sorted by number `xx-yy Name.txt` where `xx` is the plugin type and `yy` the preset number.
+Create a new `.txt` file, such as `xx-yy Name.txt`. `xx-yy` is used to sort the presets:
+`xx` is the plugin type.
+`yy` the preset number.
 
 ### GM note map Example:
 ```
