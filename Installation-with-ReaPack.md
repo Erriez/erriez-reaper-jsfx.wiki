@@ -21,4 +21,4 @@
 ![Screenshot](https://github.com/Erriez/erriez-reaper-jsfx/raw/master/screenshots/reapack_browse_packages.png)
 
 ## Next steps
-Now the scripts with presets are automatically installed and are ready to use.
+Now the scripts with presets are automatically installed and are [ready to use](https://github.com/Erriez/erriez-reaper-jsfx/wiki).
