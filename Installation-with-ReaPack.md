@@ -1,4 +1,4 @@
-# Erriez REAPER scipts installation with ReaPack
+**Erriez** REAPER scripts can be installed with the free **ReaPack**. It handles the download/installation and update of REAPER resources automatically.
 
 1. Download the free ReaPack plugin from: [http://reapack.com/](http://reapack.com/)
 2. Click in the REAPER toolbar: _Options | Show resource path in explorer/finder_.
@@ -16,3 +16,5 @@
 * Right mouse click on the packages | _Install/update selection_
 
 ![Screenshot](https://github.com/Erriez/erriez-reaper-jsfx/raw/master/screenshots/reapack_browse_packages.png)
+
+Now the scripts with presets are automatically installed and are ready to use.
