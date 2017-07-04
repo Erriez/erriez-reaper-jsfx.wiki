@@ -1,4 +1,4 @@
-**Erriez** REAPER scripts can be installed with the free **ReaPack**. It handles the download/installation and update of REAPER resources automatically.
+**Erriez** REAPER scripts can be installed with the free [ReaPack](http://reapack.com/) tool. It handles the download/installation and update of REAPER resources automatically.
 
 1. Download the free ReaPack plugin from: [http://reapack.com/](http://reapack.com/)
 2. Click in the REAPER toolbar: _Options | Show resource path in explorer/finder_.
