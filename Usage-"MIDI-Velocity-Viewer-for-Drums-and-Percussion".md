@@ -24,7 +24,7 @@ Edit the following variables in the script to change font and font size:
 Open a file explorer to the REAPER\Data directory:
 
 * Files and directories Windows 7/8/10:
-`C:\Users\<username>\AppData\Roaming\Data\erriez_midi_velocity_viewer_drums\`
+`C:\Users\<username>\AppData\Roaming\REAPER\Data\erriez_midi_velocity_viewer_drums\`
 * Files and directories Mac OS X:
 `/Users/<username>/Library/Application Support/REAPER/Data/erriez_midi_velocity_viewer_drums/`
 
