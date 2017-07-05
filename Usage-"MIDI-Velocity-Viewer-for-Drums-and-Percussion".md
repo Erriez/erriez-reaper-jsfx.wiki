@@ -72,11 +72,11 @@ Create a new `.txt` file, such as `xx-yy Name.txt`. `xx-yy` is used to sort the 
 ```
 
 ### File format
+```
 // Commment
-[Column name]
-Note number comment
-
-[Column name]
-Note number comment
-
-EOF
+[Column name 1]
+<Note number 1> <Note description>
+<Note number N> <Note description>
+[Column name N]
+<Note number 1> <Note description>
+```
